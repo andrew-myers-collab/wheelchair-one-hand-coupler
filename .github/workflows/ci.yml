@@ -1,0 +1,47 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.12", "3.14"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install
+        run: python --version
+      - name: Tests
+        run: python -m unittest discover -s tests -t .
+      - name: Demo
+        run: |
+          python coupler.py presets
+          python coupler.py stress REF-6x23 --push-n 100 --material DEMO-PRINT-A
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install OpenSCAD
+        run: sudo apt-get update && sudo apt-get install -y openscad xvfb
+      - name: Render
+        run: xvfb-run -a python coupler.py render
+      - name: Count files
+        run: |
+          test "$(ls out/*.stl | wc -l)" -eq 15
+          test "$(ls out/*.png | wc -l)" -eq 5
+      - uses: actions/upload-artifact@v4
+        with:
+          name: renders
+          path: out/

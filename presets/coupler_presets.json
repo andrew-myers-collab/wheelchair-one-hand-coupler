@@ -1,0 +1,60 @@
+{
+  "parameterSets": {
+    "REF-6x23": {
+      "n_splines": "6",
+      "minor_d": "23",
+      "major_d": "26",
+      "spline_width": "6",
+      "chamfer": "0.3",
+      "engage_len": "20",
+      "fit_clearance": "0.2",
+      "sleeve_wall": "6",
+      "set_screw": "M5"
+    },
+    "SHORT-6x23": {
+      "n_splines": "6",
+      "minor_d": "23",
+      "major_d": "26",
+      "spline_width": "6",
+      "chamfer": "0.3",
+      "engage_len": "10",
+      "fit_clearance": "0.2",
+      "sleeve_wall": "6",
+      "set_screw": "M5"
+    },
+    "SIX-16": {
+      "n_splines": "6",
+      "minor_d": "16",
+      "major_d": "20",
+      "spline_width": "4",
+      "chamfer": "0.3",
+      "engage_len": "16",
+      "fit_clearance": "0.2",
+      "sleeve_wall": "6",
+      "set_screw": "M5"
+    },
+    "EIGHT-32": {
+      "n_splines": "8",
+      "minor_d": "32",
+      "major_d": "36",
+      "spline_width": "6",
+      "chamfer": "0.3",
+      "engage_len": "24",
+      "fit_clearance": "0.2",
+      "sleeve_wall": "8",
+      "set_screw": "M5"
+    },
+    "FOUR-12": {
+      "n_splines": "4",
+      "minor_d": "12",
+      "major_d": "15",
+      "spline_width": "3",
+      "chamfer": "0.3",
+      "engage_len": "12",
+      "fit_clearance": "0.2",
+      "sleeve_wall": "6",
+      "set_screw": "M5"
+    }
+  },
+  "fileFormatVersion": "1"
+}

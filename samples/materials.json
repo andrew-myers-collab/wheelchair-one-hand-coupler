@@ -1,0 +1,4 @@
+{
+  "DEMO-PRINT-A": {"allow_bearing_MPa": 20, "allow_shear_MPa": 15, "note": "example numbers only, not design data"},
+  "DEMO-METAL-B": {"allow_bearing_MPa": 120, "allow_shear_MPa": 90, "note": "example numbers only, not design data"}
+}
