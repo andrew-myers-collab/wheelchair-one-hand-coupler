@@ -2,6 +2,8 @@
 
 # wheelchair-one-hand-coupler
 
+[![ci](https://github.com/andrew-myers-collab/wheelchair-one-hand-coupler/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/wheelchair-one-hand-coupler/actions/workflows/ci.yml)
+
 ## Problem
 A person who can push with one arm only needs both drive wheels to turn together, and the link between the
 wheels is a torque-carrying joint. This project models a straight-sided splined axle coupler concept in
@@ -90,11 +92,11 @@ Deviations from the written spec (it conflicts with its own demo and samples):
 - EIGHT-32 uses `sleeve_wall` 8 so that it gives no CPL014 warning.
 
 ## Sample renders
-Pending CI. The CI `render` job builds 15 STL and 5 PNG files and uploads them as an artifact.
-OpenSCAD was not available when this code was written, so `coupler.scad` has not been rendered yet.
+The CI `render` job builds `coupler.scad` with OpenSCAD and uploads the result as an artifact. In the first run on
+GitHub Actions (2026-12-04) the job passed: 15 STL files and 5 PNG files. No part was printed or load tested.
 
 ## Human verification status
-Not done. A person must do these before the repository is public:
+Not done. No person has done these checks yet:
 - Hand-check the reference case and one other preset against a mechanical design textbook.
 - Print the REF-6x23 coupon and record the fit at clearances 0.1, 0.2, 0.3 mm.
 - Measure a printed spline profile with a caliper against the derived dimensions.
